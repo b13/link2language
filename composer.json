@@ -2,6 +2,12 @@
     "name": "b13/link2language",
     "type": "typo3-cms-extension",
     "description": "Set Links with a specific language parameter",
+    "homepage": "https://b13.com/typo3-extensions/multilingual-typo3?utm_source=packagist&utm_medium=referral&utm_campaign=link2language#link-to-language",
+    "support": {
+        "docs": "https://b13.com/typo3-extensions/multilingual-typo3?utm_source=packagist&utm_medium=referral&utm_campaign=link2language#link-to-language",
+        "source": "https://github.com/b13/link2language",
+        "issues": "https://github.com/b13/link2language/issues"
+    },
     "license": "GPL-2.0-or-later",
     "keywords": [
         "TYPO3 CMS",
